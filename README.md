@@ -1,5 +1,7 @@
 # Let It Roll
 
+> **Moved.** Let It Roll is now the Let It Roll module of [Brex UI](https://github.com/Brinuz/wow-addon-brex-ui), with `/bui rolls`. This repository is archived and no longer updated. Disable this addon once Brex UI is installed: running both shows two windows and saves two histories.
+
 A better Need/Greed window for **World of Warcraft: Forever**. Roll on every item in one place, see each player's pick live, and keep a history of who won. Built entirely from Blizzard's own UI.
 
 <img src="docs/screenshot.png" alt="Let It Roll window during a preview" width="300">
